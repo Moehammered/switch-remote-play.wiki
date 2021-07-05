@@ -2,6 +2,16 @@
 
 This is the switch remote play wiki. It includes some helpful info and instructions on how to use the program.
 
-* Getting Started
-* Stream Setup
-* Help
+1. [Getting Started](https://github.com/Moehammered/switch-remote-play/wiki/1.-Getting-Started)
+
+2. [PC Setup](https://github.com/Moehammered/switch-remote-play/wiki/2.-PC-Setup)
+
+3. [Switch Network Config Setup](https://github.com/Moehammered/switch-remote-play/wiki/3.-Switch-Network-Config-Setup)
+
+4. [Switch Setup](https://github.com/Moehammered/switch-remote-play/wiki/4.-Switch-Setup)
+
+5. [Help it's not working](https://github.com/Moehammered/switch-remote-play/wiki/5.-Help-it's-not-working)
+
+6. [Windows Security (Virus Thread Detected)](https://github.com/Moehammered/switch-remote-play/wiki/6.-Windows-Security-(Virus-Thread-Detected))
+
+Please visit the [gbatemp release thread](https://gbatemp.net/threads/switch-remote-play-stream-your-pc-to-your-switch.579541/) to share and interact with other users, or post questions and issues you might be having.
