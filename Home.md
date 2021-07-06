@@ -12,6 +12,6 @@ This is the switch remote play wiki. It includes some helpful info and instructi
 
 5. [Help it's not working](https://github.com/Moehammered/switch-remote-play/wiki/5.-Help-it's-not-working)
 
-6. [Windows Security (Virus Threat Detected)](https://github.com/Moehammered/switch-remote-play/wiki/6.-Windows-Security-(Virus-Thread-Detected))
+6. [Windows Security (Virus Threat Detected)](https://github.com/Moehammered/switch-remote-play/wiki/6.-Windows-Security-(Virus-Threat-Detected))
 
 Please visit the [gbatemp release thread](https://gbatemp.net/threads/switch-remote-play-stream-your-pc-to-your-switch.579541/) to share and interact with other users, or post questions and issues you might be having.
