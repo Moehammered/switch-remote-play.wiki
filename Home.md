@@ -22,4 +22,8 @@ This is the switch remote play wiki. It includes some helpful info and instructi
 
 10. [Controller Configuration](https://github.com/Moehammered/switch-remote-play/wiki/10.-Controller-Configuration)
 
+11. [Mouse Configuration](https://github.com/Moehammered/switch-remote-play/wiki/11.-Mouse-Configuration)
+
+12. [Touch Configuration](https://github.com/Moehammered/switch-remote-play/wiki/12.-Touch-Configuration)
+
 Please visit the [gbatemp release thread](https://gbatemp.net/threads/switch-remote-play-stream-your-pc-to-your-switch.579541/) to share and interact with other users, or post questions and issues you might be having.
