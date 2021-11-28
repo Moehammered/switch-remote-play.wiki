@@ -20,4 +20,6 @@ This is the switch remote play wiki. It includes some helpful info and instructi
 
 9. [Encoder Configuration - h264 AMF (AMD)](https://github.com/Moehammered/switch-remote-play/wiki/9.-Encoder-Configuration-h264-AMF-(AMD))
 
+10. [Controller Configuration](https://github.com/Moehammered/switch-remote-play/wiki/10.-Controller-Configuration)
+
 Please visit the [gbatemp release thread](https://gbatemp.net/threads/switch-remote-play-stream-your-pc-to-your-switch.579541/) to share and interact with other users, or post questions and issues you might be having.
